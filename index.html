@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Runner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>⚡ PULSE RUNNER</h1>
+        <p class="subtitle">Move only during safe pulse windows!</p>
+
+        <div class="hud">
+            <span id="level">Level: 1</span>
+            <span id="score">Score: 0</span>
+            <span id="lives">Lives: 3</span>
+            <span id="timer">Time: 60</span>
+        </div>
+
+        <div id="pulseStatus">SAFE WINDOW</div>
+
+        <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+        <div class="instructions">
+            <p>← → Move | SPACE Jump</p>
+            <p>Move during SAFE pulse windows and avoid hazards!</p>
+        </div>
+
+        <button id="startBtn">START GAME</button>
+
+    </div>
+
+    <script src="js/player.js"></script>
+    <script src="js/pulse.js"></script>
+    <script src="js/levels.js"></script>
+    <script src="js/collision.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
