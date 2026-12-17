@@ -478,3 +478,7 @@ button:focus-visible {
     margin: 3px;
     border-radius: 12px;
 }
+.mobile-controls button {
+    user-select: none;
+    -webkit-user-select: none;
+}
