@@ -465,3 +465,7 @@ button:focus-visible {
     transform: scale(1.05);
     cursor: pointer;
 }
+.subtitle {
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #00dfff;
+}
