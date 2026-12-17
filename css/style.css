@@ -359,4 +359,34 @@ button:active {
     transform: translateY(-3px);
 }
 
+/* EXTRA SMALL MOBILE SCREEN SUPPORT */
+
+@media (max-width: 400px) {
+    .game-container {
+        width: 100%;
+        padding: 8px;
+        margin: 5px auto;
+    }
+
+    h1 {
+        font-size: 27px;
+        letter-spacing: 1px;
+    }
+
+    .hud span {
+        font-size: 11px;
+        padding: 5px;
+    }
+
+    canvas {
+        width: 100%;
+        height: auto;
+    }
+
+    .mobile-controls {
+        gap: 8px;
+    }
+}
+
+
 
