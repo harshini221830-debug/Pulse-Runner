@@ -474,3 +474,7 @@ button:focus-visible {
     line-height: 1.6;
     letter-spacing: 0.5px;
 }
+.mobile-controls button {
+    margin: 3px;
+    border-radius: 12px;
+}
