@@ -322,4 +322,25 @@ button:active {
     margin: 5px 0;
 }
 
+/* BUTTON GLOW ANIMATION */
+
+@keyframes buttonGlow {
+    0% {
+        box-shadow: 0 0 10px #087cff;
+    }
+
+    50% {
+        box-shadow: 0 0 25px #00dfff,
+                    0 0 40px #713bff;
+    }
+
+    100% {
+        box-shadow: 0 0 10px #087cff;
+    }
+}
+
+#startBtn {
+    animation: buttonGlow 2s ease-in-out infinite;
+}
+
 
