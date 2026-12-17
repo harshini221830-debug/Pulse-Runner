@@ -461,3 +461,7 @@ button:focus-visible {
     letter-spacing: 2px;
     text-shadow: 0 0 10px #00dfff;
 }
+#startBtn:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
