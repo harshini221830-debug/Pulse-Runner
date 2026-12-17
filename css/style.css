@@ -343,4 +343,20 @@ button:active {
     animation: buttonGlow 2s ease-in-out infinite;
 }
 
+/* HUD CARD HOVER EFFECT */
+
+.hud span {
+    background: rgba(0, 195, 255, 0.08);
+    border: 1px solid rgba(85, 234, 255, 0.3);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.hud span:hover {
+    color: #00eaff;
+    border-color: #00eaff;
+    box-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
+    transform: translateY(-3px);
+}
+
 
