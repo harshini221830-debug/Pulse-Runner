@@ -470,3 +470,7 @@ button:focus-visible {
     letter-spacing: 1px;
     text-shadow: 0 0 8px #00dfff;
 }
+.game-footer {
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
