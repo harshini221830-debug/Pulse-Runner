@@ -400,4 +400,30 @@ button:focus-visible {
         0 0 25px #713bff;
 }
 
+/* GAME LOADING MESSAGE */
+
+#loadingMessage {
+    color: #55eaff;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin: 12px auto;
+    text-shadow: 0 0 10px #00dfff;
+    animation: loadingPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingPulse {
+    0% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.4;
+    }
+}
+
 
