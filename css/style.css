@@ -214,3 +214,81 @@ button:active {
         font-size: 12px;
     }
 }
+
+/* =========================================
+   MOBILE TOUCH CONTROLS
+   ========================================= */
+
+.mobile-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.mobile-controls button {
+    width: 75px;
+    height: 65px;
+    padding: 8px;
+    margin: 0;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #087cff, #713bff);
+
+    border: 2px solid #55eaff;
+    border-radius: 15px;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    box-shadow:
+        0 0 12px #00cfff,
+        0 0 22px rgba(113, 59, 255, 0.5);
+
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.mobile-controls button:active {
+    background: linear-gradient(135deg, #00dfff, #a23bff);
+    transform: scale(0.92);
+}
+
+#jumpBtn {
+    width: 110px;
+    font-size: 17px;
+}
+
+/* Hide touch controls on larger screens */
+@media (min-width: 601px) {
+    .mobile-controls {
+        display: none;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .mobile-controls {
+        gap: 12px;
+        margin: 15px auto;
+    }
+
+    .mobile-controls button {
+        width: 65px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .mobile-controls #jumpBtn {
+        width: 100px;
+        font-size: 15px;
+    }
+}
+

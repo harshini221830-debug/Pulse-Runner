@@ -567,8 +567,6 @@ function isColliding(a, b) {
 }
 
 // CHECK PLAYER COLLISIONS
-
-
 function checkCollision() {
     if (collisionLocked) return false;
 
@@ -603,10 +601,8 @@ function checkCollision() {
                     "Lives: " + lives;
 
                 if (lives <= 0) {
-                    // All 3 lives are lost
                     endGame("MISSION FAILED!");
                 } else {
-                    // Keep the player in the current level
                     loadLevel();
 
                     showMessage("LIFE LOST! TRY AGAIN!");
@@ -658,6 +654,7 @@ function completeLevel() {
 
     if (currentLevel.id === 8) {
         showMessage("GALAXY SAVED! YOU WIN!");
+
         document.getElementById("startBtn").textContent =
             "PLAY AGAIN";
     } else {
@@ -729,7 +726,7 @@ function gameLoop() {
     animationFrame = requestAnimationFrame(gameLoop);
 }
 
-// KEYBOARD
+// KEYBOARD CONTROLS
 document.addEventListener("keydown", function(event) {
     if (["ArrowLeft", "ArrowRight", "ArrowUp", " "].includes(event.key)) {
         event.preventDefault();
@@ -742,9 +739,48 @@ document.addEventListener("keyup", function(event) {
     keys[event.key] = false;
 });
 
-// START BUTTON
+// =========================================
+// MOBILE TOUCH CONTROLS
+// =========================================
 
- // START BUTTON
+function setupTouchButton(buttonId, key) {
+    const button = document.getElementById(buttonId);
+
+    if (!button) {
+        console.log(buttonId + " not found!");
+        return;
+    }
+
+    button.addEventListener("pointerdown", function(event) {
+        event.preventDefault();
+
+        keys[key] = true;
+
+        button.setPointerCapture(event.pointerId);
+    });
+
+    button.addEventListener("pointerup", function(event) {
+        event.preventDefault();
+
+        keys[key] = false;
+    });
+
+    button.addEventListener("pointercancel", function() {
+        keys[key] = false;
+    });
+
+    button.addEventListener("lostpointercapture", function() {
+        keys[key] = false;
+    });
+
+    console.log(buttonId + " connected!");
+}
+
+setupTouchButton("leftBtn", "ArrowLeft");
+setupTouchButton("rightBtn", "ArrowRight");
+setupTouchButton("jumpBtn", "ArrowUp");
+
+// START BUTTON
 document.getElementById("startBtn").addEventListener("click", function() {
     if (gameRunning) return;
 
@@ -759,7 +795,6 @@ document.getElementById("startBtn").addEventListener("click", function() {
         timeLeft = 60;
         collisionLocked = false;
 
-        // Restart from Level 1 only after Game Over
         Levels.restartLevel();
     }
 
@@ -777,9 +812,8 @@ document.getElementById("startBtn").addEventListener("click", function() {
     gameLoop();
 });
 
-
 // INITIALIZE
 loadLevel();
 pulse.drawStatus();
 
-console.log("Pulse Runner: Corrected lives and level system loaded!");
+console.log("Pulse Runner: Keyboard and mobile controls loaded!");
