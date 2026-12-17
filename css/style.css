@@ -439,4 +439,25 @@ button:focus-visible {
 .instructions p:hover {
     color: #55eaff;
 }
+/* GAME FOOTER */
 
+.game-footer {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid rgba(85, 234, 255, 0.4);
+    color: #b8dfff;
+    font-size: 12px;
+}
+
+.game-footer p {
+    margin: 6px 0;
+}
+
+.game-footer p:first-child {
+    color: #55eaff;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #00dfff;
+}
