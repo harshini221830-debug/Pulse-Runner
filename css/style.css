@@ -425,5 +425,18 @@ button:focus-visible {
         opacity: 0.4;
     }
 }
+/* IMPROVED GAMEPLAY INSTRUCTIONS */
 
+.instructions p {
+    color: #d8f6ff;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+    padding: 4px 10px;
+    transition: color 0.3s ease;
+}
+
+.instructions p:hover {
+    color: #55eaff;
+}
 
